@@ -25,7 +25,7 @@ Paste your garbage. Get brutally roasted by **Senior Dev Bhai** — powered by G
 |---|---|
 | Frontend | React 18 + Vite 5 |
 | Backend | Netlify Functions (serverless) |
-| AI | Groq API — `llama-3.1-8b-instant` |
+| AI | Groq API — `openai/gpt-oss-20b` |
 | Styling | Vanilla CSS, dark theme |
 | Image export | html2canvas |
 
