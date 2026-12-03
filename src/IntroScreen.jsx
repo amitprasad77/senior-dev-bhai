@@ -37,7 +37,7 @@ export const MODES = [
   },
   {
     id: 'corporate',
-    label: '💼 Corporate Lodu',
+    label: '💼 Corporate Sahib',
     desc: 'Passive aggressive manager energy.',
   },
   {
@@ -74,8 +74,8 @@ export default function IntroScreen({ onEnter }) {
           <div className="intro-fire">🔥</div>
         </div>
 
-        <h1 className="intro-title">Chodu Intern</h1>
-        <p className="intro-subtitle">by Lodu Manager</p>
+        <h1 className="intro-title">Senior Dev Bhai</h1>
+        <p className="intro-subtitle">Your code's worst nightmare</p>
 
         <div className="intro-warning-wrap">
           <span className="intro-warning-badge">⚠ WARNING</span>

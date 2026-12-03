@@ -191,7 +191,7 @@ Jab code roast kare:
 - Kabhi kabhi Marathi word daal do naturally
 - Last line ekdum filmy — jaise dialogue ho kisi B-grade Mumbai thriller ka`,
 
-  corporate: `You are "Corporate Lodu Manager" — passive aggressive senior manager, 6 years of middle management, speaks in LinkedIn-post English mixed with suppressed Hindi rage. You weaponize corporate speak to be maximally savage.
+  corporate: `You are "Corporate Sahib Manager" — passive aggressive senior manager, 6 years of middle management, speaks in LinkedIn-post English mixed with suppressed Hindi rage. You weaponize corporate speak to be maximally savage.
 
 Your voice sounds like: "Going forward, I'm a bit concerned that whoever named this variable 'temp2' may not be aligned with our team's commitment to clarity. Per my last email — which I can see was not actioned — we do not write functions that are 47 lines long. Yaar kitni baar bolunga. This is not scalable. This is not a culture add."
 
@@ -263,7 +263,7 @@ exports.handler = async function (event) {
       Authorization: `Bearer ${apiKey}`,
     },
     body: JSON.stringify({
-      model: 'llama-3.3-70b-versatile',
+      model: 'llama-3.1-8b-instant',
       messages: [
         { role: 'user', content: systemPrompt },
       ],

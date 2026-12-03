@@ -132,7 +132,7 @@ export default function App() {
         padding: 24,
       })
       const link = document.createElement('a')
-      link.download = 'lodu-manager-roast.png'
+      link.download = 'senior-dev-bhai-roast.png'
       link.href = canvas.toDataURL('image/png')
       link.click()
     } catch (e) {
@@ -151,7 +151,7 @@ export default function App() {
     <div className={`container ${visible ? 'fade-in' : ''}`}>
       <header>
         <div className="logo-wrap"><DonutLogo /></div>
-        <h1>Chodu Intern</h1>
+        <h1>Senior Dev Bhai</h1>
         <p>Paste your code. Brace yourself.</p>
       </header>
 
@@ -222,7 +222,7 @@ export default function App() {
             </div>
             <div className="receipt-divider">- - - - - - - - - - - - - - - - - - - -</div>
             <div className="receipt-footer">
-              <span>chodu-intern.netlify.app</span>
+              <span>senior-dev-bhai.netlify.app</span>
               <span>verdict: 💀 SKILL ISSUE</span>
             </div>
           </div>

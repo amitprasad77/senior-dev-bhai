@@ -1,8 +1,8 @@
-# 🍩 Chodu Intern
+# 🍩 Senior Dev Bhai
 
 > AI-powered code roaster that judges your code like a disappointed senior dev who's seen too much.
 
-Paste your garbage. Get brutally roasted by **Lodu Manager** — powered by Groq + Llama 3.3 70B. 6 roast modes. No mercy. No sugarcoating. Pure dev shame. 🔥💀
+Paste your garbage. Get brutally roasted by **Senior Dev Bhai** — powered by Groq + Llama 3.1 8B. 6 roast modes. No mercy. No sugarcoating. Pure dev shame. 🔥💀
 
 **Live:** [roast-dev.netlify.app](https://roast-dev.netlify.app)
 
@@ -25,7 +25,7 @@ Paste your garbage. Get brutally roasted by **Lodu Manager** — powered by Groq
 |---|---|
 | Frontend | React 18 + Vite 5 |
 | Backend | Netlify Functions (serverless) |
-| AI | Groq API — `llama-3.3-70b-versatile` |
+| AI | Groq API — `llama-3.1-8b-instant` |
 | Styling | Vanilla CSS, dark theme |
 | Image export | html2canvas |
 
@@ -37,7 +37,7 @@ Paste your garbage. Get brutally roasted by **Lodu Manager** — powered by Groq
 | 👴 Desi Uncle | Retired govt engineer, full Hindi, hamare zamane energy |
 | 🌾 Bihari Bhaiya | Patna senior dev, Bhojpuri-flavoured destruction |
 | 😎 Mumbai Tapori | Dharavi bred, street-smart, Marathi words thrown in |
-| 💼 Corporate Lodu | Passive aggressive manager, LinkedIn-post English |
+| 💼 Corporate Sahib | Passive aggressive manager, LinkedIn-post English |
 | 🎭 Bengali Dada | Intellectual bhadralok, Kolkata references, Tagore-level disappointment |
 
 ## Project Structure
@@ -66,8 +66,8 @@ Paste your garbage. Get brutally roasted by **Lodu Manager** — powered by Groq
 
 ```bash
 # 1. clone
-git clone https://github.com/your-username/chodu-intern.git
-cd chodu-intern
+git clone https://github.com/amitprasad77/senior-dev-bhai.git
+cd senior-dev-bhai
 
 # 2. install
 npm install
